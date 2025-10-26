@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/SkyCast/static/js/main.0eb65baa.js",
+    "index.html": "/SkyCast/index.html",
+    "main.0eb65baa.js.map": "/SkyCast/static/js/main.0eb65baa.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.0eb65baa.js"
+  ]
+}
